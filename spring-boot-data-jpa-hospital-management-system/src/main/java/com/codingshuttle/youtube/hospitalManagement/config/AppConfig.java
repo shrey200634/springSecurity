@@ -31,7 +31,7 @@ public class AppConfig {
         return configuration.getAuthenticationManager();
     }
 
-//    @Bean
+//    @Bean to use user detail service
     UserDetailsService userDetailsService() {
         UserDetails user1 = User.withUsername("admin")
                 .password(passwordEncoder().encode("pass"))
